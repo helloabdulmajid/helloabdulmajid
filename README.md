@@ -1,7 +1,7 @@
 
 # Hi, I'm Abdul Majid 👋
 
-### Full Stack Developer | Java • Spring Boot • React • Next.js
+### Full Stack Developer | Java • Spring Boot • React • Next.js • Javascript • Node.js • AWS
 
 Building web applications, REST APIs, and practical solutions with clean, maintainable code.
 
@@ -13,7 +13,7 @@ Building web applications, REST APIs, and practical solutions with clean, mainta
 ## 👨‍💻 About Me
 
 - Full Stack Developer with experience building and maintaining web applications.
-- Strong focus on **Java, Spring Boot, REST APIs, and backend development**.
+- Strong focus on **Java, Spring Boot, Node.js, REST APIs, and backend development**.
 - Experienced with frontend development using **React, Next.js, and TypeScript**.
 - Working with relational and NoSQL databases, cloud services, and modern development tools.
 - Currently working on freelance projects and building practical products.
